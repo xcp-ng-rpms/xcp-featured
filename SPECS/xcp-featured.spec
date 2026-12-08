@@ -1,6 +1,6 @@
 Name:           xcp-featured
 Version:        1.2.2
-Release:        2%{?dist}
+Release:        2~26123.1%{?dist}
 Summary:        XCP-ng feature daemon
 Group:          System/Hypervisor
 License:        ISC
